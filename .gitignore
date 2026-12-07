@@ -6,3 +6,5 @@ xcuserdata/
 DerivedData/
 Config/Local.xcconfig
 .build-app/
+# Cargo build output. Do not commit crate binaries or the macOS .build-release tree.
+target/
